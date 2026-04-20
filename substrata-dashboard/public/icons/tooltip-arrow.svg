@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20.8284 10.4142" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector 1" d="M1.20718 0.5L19.6212 0.5L10.4142 9.70703L1.20718 0.5Z" stroke="var(--stroke-0, #44536A)"/>
+<g id="Vector 2 (Stroke)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1.41421 0L10.4142 9L19.4142 0L1.41421 0ZM16.9142 1L3.91421 1L10.4142 7.5L16.9142 1Z" fill="var(--fill-0, #18222F)"/>
+<path d="M3.91421 1L16.9142 1L10.4142 7.5L3.91421 1Z" fill="var(--fill-0, #18222F)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <rect width="40" height="40" rx="8" fill="#5b21b6"/>
+  <!-- Tessera diamond — interlocked quadrant tile -->
+  <path d="M20 9 L31 20 L20 31 L9 20 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="14" y1="20" x2="26" y2="20" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+  <line x1="20" y1="14" x2="20" y2="26" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+</svg>

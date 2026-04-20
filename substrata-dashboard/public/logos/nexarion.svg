@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="8" fill="#1A56DB"/>
+  <!-- Stylised N: two verticals + diagonal -->
+  <path d="M10 30V10l14 16V10h6v20H16L10 14v16z" fill="white"/>
+</svg>

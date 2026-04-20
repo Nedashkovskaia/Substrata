@@ -1,0 +1,33 @@
+@use '../../styles/mixins' as mixins;
+
+.button {
+  @include mixins.buttonBase;
+
+  &--xs {
+    @include mixins.buttonSizeXS;
+  }
+
+  &--s {
+    @include mixins.buttonSizeS;
+  }
+
+  &--m {
+    @include mixins.buttonSizeM;
+  }
+
+  &--default {
+    @include mixins.buttonVariantDefault;
+  }
+
+  &--primary {
+    @include mixins.buttonVariantPrimary;
+  }
+
+  &--secondary {
+    @include mixins.buttonVariantSecondary;
+  }
+
+  &--error {
+    @include mixins.buttonVariantError;
+  }
+}

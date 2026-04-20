@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  macOS LaunchAgent — runs grow_db.py nightly at 9 PM.
+
+  Install:
+    cp /Users/Anastasia/Desktop/Substrata/substrata-backend/com.substrata.growdb.plist \
+       ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.substrata.growdb.plist
+
+  Uninstall:
+    launchctl unload ~/Library/LaunchAgents/com.substrata.growdb.plist
+    rm ~/Library/LaunchAgents/com.substrata.growdb.plist
+
+  Logs:
+    tail -f /tmp/substrata-growdb.log
+    tail -f /tmp/substrata-growdb-error.log
+
+  Run manually without cron:
+    cd /Users/Anastasia/Desktop/Substrata/substrata-backend && python grow_db.py
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.substrata.growdb</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/Anastasia/Desktop/Substrata/substrata-backend/venv/bin/python</string>
+        <string>/Users/Anastasia/Desktop/Substrata/substrata-backend/grow_db.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/Anastasia/Desktop/Substrata/substrata-backend</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>21</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/substrata-growdb.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/substrata-growdb-error.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
